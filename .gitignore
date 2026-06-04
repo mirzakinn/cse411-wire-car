@@ -1,0 +1,9 @@
+# build artifact (compiled binary)
+wirecar
+*.dSYM/
+
+# assignment pdf
+CSE 411 Projects.pdf
+
+# OS junk
+.DS_Store
